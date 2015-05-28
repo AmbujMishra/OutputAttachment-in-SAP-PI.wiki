@@ -94,8 +94,24 @@ try{
              }
 																												 }
  
-												}`
+public class File1
+{
+	public String parseF1(Document doc) throws ParseException {
+		return "file 1 content";				// DOM to flat file, refer this http://scn.sap.com/docs/DOC-53784
+	}
+}
+
+public class File2
+{
+	public String parseF2(Document doc) throws ParseException {
+		return "file 2 content";  // DOM to flat file, refer this http://scn.sap.com/docs/DOC-53784
+	}
+}												}`
 
 imports:
+java.util.zip.*
+javax.xml.parsers.DocumentBuilderFactory
+javax.xml.parsers.DocumentBuilder
+java.io.*
 
 Open Ends:
